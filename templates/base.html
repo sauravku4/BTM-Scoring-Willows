@@ -26,15 +26,24 @@ href="{{ url_for('static', filename='css/style.css') }}">
 <body>
 
 <nav class="navbar navbar-dark bg-dark">
+    <div class="container">
 
-<div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="/">
 
-<a class="navbar-brand">
-🏏 BTM Scoring Willows
-</a>
+            <img
+                src="{{ url_for('static', filename='images/team_logo.jpg') }}"
+                alt="BSW Logo"
+                width="50"
+                height="50"
+                class="me-2 rounded-circle">
 
-</div>
+            <span>
+                BTM Scoring Willows
+            </span>
 
+        </a>
+
+    </div>
 </nav>
 
 <div class="container mt-4">
