@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>
+Create Match
+</h2>
+
+<form method="POST">
+
+<div class="mb-3">
+
+<label>
+Tournament Name
+</label>
+
+<input
+type="text"
+name="tournament_name"
+class="form-control"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>
+Match Type
+</label>
+
+<select
+name="match_type"
+class="form-select">
+
+<option>
+Tennis Ball
+</option>
+
+<option>
+Leather Ball
+</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label>
+Venue
+</label>
+
+<input
+type="text"
+name="venue"
+class="form-control"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>
+Match Date & Time
+</label>
+
+<input
+type="datetime-local"
+name="match_datetime"
+class="form-control"
+required>
+
+</div>
+
+<button
+class="btn btn-success">
+
+Create Match
+
+</button>
+
+</form>
+
+{% endblock %}

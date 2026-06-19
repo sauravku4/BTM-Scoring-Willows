@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>
+Upcoming Matches
+</h2>
+
+{% for match in matches %}
+
+<div class="card mb-3">
+
+<div class="card-body">
+
+<h4>
+{{match.tournament_name}}
+</h4>
+
+<p>
+
+<b>Match Type:</b>
+
+{{match.match_type}}
+
+</p>
+
+<p>
+
+<b>Venue:</b>
+
+{{match.venue}}
+
+</p>
+
+<p>
+
+<b>Date:</b>
+
+{{match.match_datetime}}
+
+</p>
+
+<a
+href="/match/{{match.id}}"
+class="btn btn-primary">
+
+View Match
+
+</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="card">
+
+<div class="card-body">
+
+<h3>
+
+Join Squad
+
+</h3>
+
+<form method="POST">
+
+<div class="mb-3">
+
+<label>
+
+Player Name
+
+</label>
+
+<input
+type="text"
+name="player_name"
+class="form-control"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+type="text"
+name="phone_number"
+class="form-control"
+required>
+
+</div>
+
+<button
+class="btn btn-success">
+
+Register
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
